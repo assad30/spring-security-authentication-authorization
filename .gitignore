@@ -1,0 +1,25 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# MongoDB / Database files
+data/
+*.wt
+*.turtle
+journal/
+diagnostic.data/
+
+# Node / Frontend
+node_modules/
+
+# Env
+.env
